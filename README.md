@@ -42,4 +42,4 @@ A RESTful backend application built using **Node.js**, **Express.js**, and **Mon
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/sarthaklabhade1212/Syntecxhub_User_Management_System.git
+git clone https://github.com/Khushi-1212/Syntecxhub_User_Management_System.git
